@@ -2,8 +2,8 @@
   "model_name": "sentence-transformers/all-MiniLM-L6-v2",
   "embedding_dim": 384,
   "creation_date": "2026-03-01T14:55:00.539985",
-  "last_update": "2026-11-05T03:29:44.212571",
-  "total_papers": 226269,
+  "last_update": "2026-12-02T04:45:50.089812",
+  "total_papers": 226792,
   "note": "b2000 embeddings are split by index (not year) to maintain order and stay under 50MB",
   "embedding_structure": [
     "b2000_part1",
@@ -61,13 +61,13 @@
       "papers_added": 15
     },
     "2025s": {
-      "num_papers": 13134,
-      "file_size_mb": 9.6197509765625,
+      "num_papers": 13657,
+      "file_size_mb": 10.0028076171875,
       "year_range": "2025-2027",
       "source_csv": "papers_2025s.csv",
-      "creation_date": "2026-11-05T03:29:44.188908",
-      "papers_added": 427
+      "creation_date": "2026-12-02T04:45:50.062544",
+      "papers_added": 523
     }
   },
-  "total_size_mb": 165.7252197265625
+  "total_size_mb": 166.1082763671875
 }
